@@ -1,5 +1,6 @@
 ---
 title: "A Long Distance Relationship with Kerberos"
+description: "Attacks on domain-joined Linux systems that support Kerberos SSO through SSSD, including UPN spoofing and sAMAccountName confusion."
 authors: [zavier]
 ---
 
@@ -45,7 +46,7 @@ authors: [zavier]
 
 [`Kerberos`](https://en.wikipedia.org/wiki/Kerberos_(protocol)) is an authentication protocol developed by MIT to provide secure authentication over an insecure network, the protocol has since seen widespread adoption, particularly in [Microsoft Active Directory Domain Services (AD DS)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview), as well as in other systems such as [FreeIPA](https://www.freeipa.org/). 
 
-![](../assets/img/ldr/krbmsg.png)
+![Kerberos message flow: client exchanges AS and TGS messages with the KDC, then AP messages with the application server](../assets/img/ldr/krbmsg.png)
 
 Due to the demand for cross-platform authentication and [Single Sign-On (SSO) capabilities](https://docs.redhat.com/en/documentation/red_hat_satellite/6.16/html/configuring_authentication_for_red_hat_satellite_users/configuring-kerberos-sso-for-active-directory-users-in-project_authentication), Kerberos has become a critical component in modern authentication systems via intermediaries like [System Security Services Daemon (SSSD)](https://sssd.io/docs/krb/krb-introduction.html). This, however, has led to a situation where vendors have their own interpretations (and limitations) within the Kerberos protocol, resulting in a fragmented ecosystem.
 

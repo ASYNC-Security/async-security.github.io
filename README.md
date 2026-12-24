@@ -19,6 +19,7 @@ Add `_posts/YYYY-MM-DD-my-post.md`. It is published at `/my-post.html` and liste
 ---
 title: "Post title"
 list_title: "Homepage title"   # optional, defaults to title
+description: "One-line summary" # shown in search results and link previews
 authors: [zavier]              # ids from _data/authors.yml
 ---
 ```

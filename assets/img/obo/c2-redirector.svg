@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="720" height="180" rx="6" fill="#fff"/>
+  <g stroke-width="2" font-size="16">
+    <rect x="20" y="55" width="170" height="70" rx="8" fill="#f8cecc" stroke="#b85450"/>
+    <rect x="275" y="55" width="170" height="70" rx="8" fill="#dae8fc" stroke="#6c8ebf"/>
+    <rect x="530" y="55" width="170" height="70" rx="8" fill="#d5e8d4" stroke="#82b366"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#222">
+    <text x="105" y="96">Compromised host</text>
+    <text x="360" y="96">Redirector</text>
+    <text x="615" y="96">C2 server</text>
+  </g>
+  <g stroke="#333" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M190 90H273"/>
+    <path d="M445 90H528"/>
+  </g>
+  <g font-size="13" fill="#333">
+    <text x="232" y="78">callback</text>
+    <text x="487" y="78">forwards</text>
+  </g>
+</svg>
