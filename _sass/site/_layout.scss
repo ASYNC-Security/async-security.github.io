@@ -1,0 +1,29 @@
+/* Layout adjustments */
+header {
+    width: 200px;
+    float: left;
+    position: relative;
+    margin-left: -20px;
+}
+
+section {
+    width: calc(100% - 220px);
+    float: right;
+    margin-left: 0;
+    padding-left: 20px;
+}
+
+footer {
+    display: none;
+}
+
+@media (max-width: 962px) {
+    header {
+        display: none;
+    }
+    section {
+        width: 100%;
+        float: none;
+        padding-left: 0;
+    }
+}

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<div class="post-header">
+    <a href="/" class="back-button">
+        {% include icons/arrow-left.svg %}
+        Back
+    </a>
+
+    {% if page.date %}
+    <small class="post-meta">{{ page.date | date: "%-d %B %Y" }}</small>
+    {% endif %}
+</div>
+
+{% if page.subtitle %}
+<p><em>{{ page.subtitle }}</em></p>
+{% endif %}
+
+{% for id in page.authors %}
+{% include author-card.html id=id %}
+{% endfor %}
+
+{% include mini-toc.html %}
+
+{{ content }}
+
+<script src="{{ '/assets/js/toc.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>

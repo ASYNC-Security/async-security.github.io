@@ -1,0 +1,5 @@
+{% comment %} Overrides the empty hook in the theme's default layout to load per-layout styles after style.css. {% endcomment %}
+{% if page.layout == 'post' or page.layout == 'home' %}
+<link rel="stylesheet" href="{{ page.layout | prepend: '/assets/css/' | append: '.css?v=' | append: site.github.build_revision | relative_url }}">
+{% endif %}
+{% include head-custom-google-analytics.html %}

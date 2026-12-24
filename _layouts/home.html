@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<div class="hero-section">
+  <div class="hero-content">
+    <h1 class="company-title">ASYNC Security Labs</h1>
+    <p class="company-tagline">Cybersecurity research lab and training provider specializing in custom security services, tailored enterprise training, and exclusive events.</p>
+  </div>
+</div>
+
+<div class="social-section">
+  <div class="social-links">
+    <a href="https://github.com/ASYNC-Security" class="social-link github" aria-label="GitHub">
+      {% include icons/github.svg %}
+    </a>
+    <a href="https://www.linkedin.com/company/async-security-labs/" class="social-link linkedin" aria-label="LinkedIn">
+      {% include icons/linkedin.svg %}
+    </a>
+  </div>
+</div>
+
+<div class="posts-section">
+  <div class="posts-list">
+    {% for post in site.posts %}
+    <article class="post-item">
+      <h3><a href="{{ post.url | relative_url }}">{{ post.list_title | default: post.title }}</a></h3>
+      <span class="post-date">{{ post.date | date: "%Y" }}</span>
+    </article>
+    {% endfor %}
+  </div>
+</div>

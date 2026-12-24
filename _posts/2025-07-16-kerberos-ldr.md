@@ -1,12 +1,6 @@
 ---
-date: 2025-07-16
-layout: page
-authors: 
-  - name: "Zavier Lee"
-    avatar: "./assets/img/authors/zavier.png"
-    title: "Offensive Security Engineer"
-    twitter: "https://x.com/gatariee"
-    github: "https://github.com/gatariee"
+title: "A Long Distance Relationship with Kerberos"
+authors: [zavier]
 ---
 
 # A Long Distance Relationship with Kerberos
@@ -51,7 +45,7 @@ authors:
 
 [`Kerberos`](https://en.wikipedia.org/wiki/Kerberos_(protocol)) is an authentication protocol developed by MIT to provide secure authentication over an insecure network, the protocol has since seen widespread adoption, particularly in [Microsoft Active Directory Domain Services (AD DS)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview), as well as in other systems such as [FreeIPA](https://www.freeipa.org/). 
 
-![](./assets/img/ldr/krbmsg.png)
+![](../assets/img/ldr/krbmsg.png)
 
 Due to the demand for cross-platform authentication and [Single Sign-On (SSO) capabilities](https://docs.redhat.com/en/documentation/red_hat_satellite/6.16/html/configuring_authentication_for_red_hat_satellite_users/configuring-kerberos-sso-for-active-directory-users-in-project_authentication), Kerberos has become a critical component in modern authentication systems via intermediaries like [System Security Services Daemon (SSSD)](https://sssd.io/docs/krb/krb-introduction.html). This, however, has led to a situation where vendors have their own interpretations (and limitations) within the Kerberos protocol, resulting in a fragmented ecosystem.
 

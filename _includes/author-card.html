@@ -1,0 +1,27 @@
+{% assign author = site.data.authors[include.id] %}
+<div class="author-section">
+    <div class="author-label">Author</div>
+    <div class="author-info">
+        {% if author.avatar %}
+        <img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" class="author-avatar">
+        {% endif %}
+        <div class="author-details">
+            <div class="author-name">{{ author.name }}</div>
+            {% if author.title %}
+            <div class="author-title">{{ author.title }}</div>
+            {% endif %}
+            <div class="author-links">
+                {% if author.twitter %}
+                <a href="{{ author.twitter }}" target="_blank" class="social-link twitter" aria-label="Twitter">
+                    {% include icons/x.svg %}
+                </a>
+                {% endif %}
+                {% if author.github %}
+                <a href="{{ author.github }}" target="_blank" class="social-link github" aria-label="GitHub">
+                    {% include icons/github.svg %}
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
