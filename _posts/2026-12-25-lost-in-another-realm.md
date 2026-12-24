@@ -1,7 +1,7 @@
 ---
 team: red
 title: "Lost in Another Realm"
-description: "Testing Kerberos service name substitution on FreeIPA, why Impacket and NetExec struggle with it, and six findings we reported to Red Hat."
+description: "A deep dive into FreeIPA"
 authors: [zavier]
 ---
 

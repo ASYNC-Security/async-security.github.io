@@ -2,7 +2,7 @@
 team: blue
 title: "Found in Another Realm"
 subtitle: "Part 2 of Lost in Another Realm: detecting attacks on FreeIPA"
-description: "Detecting attacks on FreeIPA from its KDC, directory server, Apache and Samba logs, with hunting scripts and Suricata rules."
+description: "Detecting attacks on FreeIPA"
 date: 2026-12-25 00:01:00 +0800  # after Part 1, so the older/newer links are in order
 authors: [zavier]
 ---
