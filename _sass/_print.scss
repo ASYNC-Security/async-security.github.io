@@ -1,0 +1,46 @@
+@media print {
+    :root {
+        --bg: #fff;
+        --surface: #fff;
+        --surface-2: #fff;
+        --line: #ccc;
+        --text: #000;
+        --text-strong: #000;
+        --muted: #444;
+    }
+
+    html {
+        color-scheme: light;
+    }
+
+    .site-header,
+    .site-footer,
+    .hero-mark,
+    .back-link,
+    .post-nav,
+    .heading-link,
+    .copy-button,
+    .step-arrow,
+    .step-markers,
+    .js .toc-container,
+    .js .side-toc {
+        display: none;
+    }
+
+    .js .post {
+        display: block;
+        padding: 0;
+    }
+
+    pre {
+        border: 1px solid #ccc;
+        background: none;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+
+    pre span,
+    :not(pre) > code {
+        color: #000 !important;
+    }
+}

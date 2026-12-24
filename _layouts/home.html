@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<section class="hero">
+    <div class="hero-text">
+        <h1 class="hero-title">
+            <span class="visually-hidden">{{ site.title }}</span>
+            <span class="hero-word" aria-hidden="true"><i>A</i><i>S</i><i>Y</i><i>N</i><i>C</i></span>
+            <span class="hero-sub" aria-hidden="true">Security Labs</span>
+        </h1>
+        <p class="hero-tagline">{{ page.description }}</p>
+    </div>
+    <div class="hero-mark" id="heroMark">{% include icons/mark.svg %}</div>
+</section>
+
+<section class="posts" aria-label="Posts">
+    {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+    {% for year in years %}
+    <div class="posts-year">
+        <h2 class="posts-year-label">{{ year.name }}</h2>
+        <ol class="posts-list">
+            {% assign days = year.items | group_by_exp: "post", "post.date | date: '%F'" %}
+            {% for day in days %}
+            {% assign day_posts = day.items | sort: "title" %}
+            {% for post in day_posts %}
+            <li class="post-item"{% if post.team %} data-team="{{ post.team | escape }}"{% endif %}>
+                <time class="post-item-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b" }}</time>
+                <div class="post-item-body">
+                    <h3 class="post-item-title"><a href="{{ post.url | relative_url }}">{{ post.list_title | default: post.title }}</a></h3>
+                    {% if post.description %}
+                    <p class="post-item-description">{{ post.description }}</p>
+                    {% endif %}
+                    {% for id in post.authors %}
+                    {% assign author = site.data.authors[id] %}
+                    <span class="post-item-author">
+                        {% if author.avatar %}<img src="{{ author.avatar | relative_url }}" alt="" width="24" height="24" loading="lazy">{% endif %}
+                        {{ author.name }}
+                    </span>
+                    {% endfor %}
+                </div>
+            </li>
+            {% endfor %}
+            {% endfor %}
+        </ol>
+    </div>
+    {% endfor %}
+</section>
+
+<script src="{{ '/assets/js/home.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>

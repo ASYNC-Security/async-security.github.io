@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Impacket&#x27;s SMB client puts a header in front of the ticket, and its LDAP client doesn&#x27;t. AD accepts both, but FreeIPA refuses the one without a header</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="300" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">What Impacket sends</text>
+  <text x="690" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">AD</text>
+  <text x="850" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">FreeIPA</text>
+  <rect x="20" y="60" width="920" height="100" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="116" font-size="16" fill="#fff" font-weight="600">SMB client</text>
+  <rect x="170" y="78" width="200" height="64" fill="#2a2a31" stroke="#f0b86e" stroke-width="2"/>
+  <text x="270" y="105" font-size="16" fill="#f0b86e" font-weight="600" text-anchor="middle">Header</text>
+  <text x="270" y="128" font-size="14" fill="#9c9ca8" text-anchor="middle">&quot;This is Kerberos&quot;</text>
+  <rect x="378" y="78" width="200" height="64" fill="#2a2a31"/>
+  <text x="478" y="105" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Ticket</text>
+  <text x="478" y="128" font-size="14" fill="#9c9ca8" text-anchor="middle">And authenticator</text>
+  <rect x="620" y="85" width="140" height="50" fill="#8fd6b4"/>
+  <text x="690" y="116" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Accepted</text>
+  <rect x="780" y="85" width="140" height="50" fill="#8fd6b4"/>
+  <text x="850" y="116" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Accepted</text>
+  <rect x="20" y="172" width="920" height="100" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="228" font-size="16" fill="#fff" font-weight="600">LDAP client</text>
+  <rect x="170" y="190" width="200" height="64" fill="#2a2a31" stroke="#ff5757" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="270" y="217" font-size="16" fill="#ff5757" font-weight="600" text-anchor="middle">No header</text>
+  <text x="270" y="240" font-size="14" fill="#9c9ca8" text-anchor="middle">Left out</text>
+  <rect x="378" y="190" width="200" height="64" fill="#2a2a31"/>
+  <text x="478" y="217" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Ticket</text>
+  <text x="478" y="240" font-size="14" fill="#9c9ca8" text-anchor="middle">And authenticator</text>
+  <rect x="620" y="197" width="140" height="50" fill="#8fd6b4"/>
+  <text x="690" y="228" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Accepted</text>
+  <rect x="780" y="197" width="140" height="50" fill="#2a2a31" stroke="#ff5757" stroke-width="1.5"/>
+  <text x="850" y="228" font-size="15" fill="#ff5757" font-weight="600" text-anchor="middle">Refused</text>
+</svg>

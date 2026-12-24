@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Without a checksum, FreeIPA refuses the request but AD still issues a ticket. With a correct one, both issue a ticket. With a wrong one, both refuse</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="330" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">The request has</text>
+  <text x="575" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">AD</text>
+  <text x="815" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">FreeIPA</text>
+  <rect x="20" y="60" width="920" height="74" fill="#1b1b20" stroke="#ff5757" stroke-width="2"/>
+  <text x="40" y="93" font-size="17" fill="#fff" font-weight="600">No checksum</text>
+  <text x="40" y="117" font-size="15" fill="#9c9ca8">What Impacket sends</text>
+  <rect x="465" y="72" width="220" height="50" fill="#8fd6b4"/>
+  <text x="575" y="103" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Ticket issued</text>
+  <rect x="705" y="72" width="220" height="50" fill="#2a2a31" stroke="#ff5757" stroke-width="1.5"/>
+  <text x="815" y="103" font-size="15" fill="#ff5757" font-weight="600" text-anchor="middle">Refused</text>
+  <rect x="20" y="146" width="920" height="74" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="179" font-size="17" fill="#fff" font-weight="600">A correct checksum</text>
+  <text x="40" y="203" font-size="15" fill="#9c9ca8">What FreeIPA expects</text>
+  <rect x="465" y="158" width="220" height="50" fill="#8fd6b4"/>
+  <text x="575" y="189" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Ticket issued</text>
+  <rect x="705" y="158" width="220" height="50" fill="#8fd6b4"/>
+  <text x="815" y="189" font-size="15" fill="#131316" font-weight="600" text-anchor="middle">Ticket issued</text>
+  <rect x="20" y="232" width="920" height="74" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="265" font-size="17" fill="#fff" font-weight="600">A wrong checksum</text>
+  <text x="40" y="289" font-size="15" fill="#9c9ca8">Changed on the way</text>
+  <rect x="465" y="244" width="220" height="50" fill="#2a2a31" stroke="#ff5757" stroke-width="1.5"/>
+  <text x="575" y="275" font-size="15" fill="#ff5757" font-weight="600" text-anchor="middle">Refused</text>
+  <rect x="705" y="244" width="220" height="50" fill="#2a2a31" stroke="#ff5757" stroke-width="1.5"/>
+  <text x="815" y="275" font-size="15" fill="#ff5757" font-weight="600" text-anchor="middle">Refused</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Tickets for five services, renamed and sent to Samba, the Web UI and the directory server. Each one only accepts the ticket that was issued for it, except that Samba also accepts a host ticket once it has the host keys</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="480" fill="#131316"/>
+  <text x="222" y="38" font-size="15" fill="#9c9ca8" text-anchor="end">Sent to</text>
+  <text x="222" y="62" font-size="15" fill="#9c9ca8" text-anchor="end">Renamed to</text>
+  <text x="30" y="62" font-size="15" fill="#9c9ca8">Issued for</text>
+  <text x="356" y="38" font-size="18" fill="#fff" font-weight="600" text-anchor="middle">Samba</text>
+  <text x="356" y="62" font-size="15" fill="#f0b86e" class="mono" text-anchor="middle">cifs/dc02</text>
+  <text x="588" y="38" font-size="18" fill="#fff" font-weight="600" text-anchor="middle">Web UI</text>
+  <text x="588" y="62" font-size="15" fill="#f0b86e" class="mono" text-anchor="middle">HTTP/dc02</text>
+  <text x="820" y="38" font-size="18" fill="#fff" font-weight="600" text-anchor="middle">Directory server</text>
+  <text x="820" y="62" font-size="15" fill="#f0b86e" class="mono" text-anchor="middle">ldap/dc02</text>
+  <text x="30" y="123" font-size="17" fill="#d9d9de" class="mono">host/dc02</text>
+  <rect x="250" y="86" width="212" height="62" fill="#8fd6b4"/>
+  <text x="356" y="113" font-size="16" fill="#131316" font-weight="600" text-anchor="middle">Accepted</text>
+  <text x="356" y="135" font-size="14" fill="#131316" text-anchor="middle">If Samba has the host keys</text>
+  <rect x="482" y="86" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="588" y="123" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="714" y="86" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="820" y="123" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <text x="30" y="199" font-size="17" fill="#d9d9de" class="mono">cifs/dc02</text>
+  <rect x="250" y="162" width="212" height="62" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="356" y="189" font-size="16" fill="#8fd6b4" font-weight="600" text-anchor="middle">Accepted</text>
+  <text x="356" y="211" font-size="14" fill="#9c9ca8" text-anchor="middle">Its own ticket</text>
+  <rect x="482" y="162" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="588" y="199" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="714" y="162" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="820" y="199" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <text x="30" y="275" font-size="17" fill="#d9d9de" class="mono">HTTP/dc02</text>
+  <rect x="250" y="238" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="356" y="275" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="482" y="238" width="212" height="62" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="588" y="265" font-size="16" fill="#8fd6b4" font-weight="600" text-anchor="middle">Accepted</text>
+  <text x="588" y="287" font-size="14" fill="#9c9ca8" text-anchor="middle">Its own ticket</text>
+  <rect x="714" y="238" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="820" y="275" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <text x="30" y="351" font-size="17" fill="#d9d9de" class="mono">ldap/dc02</text>
+  <rect x="250" y="314" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="356" y="351" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="482" y="314" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="588" y="351" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="714" y="314" width="212" height="62" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="820" y="341" font-size="16" fill="#8fd6b4" font-weight="600" text-anchor="middle">Accepted</text>
+  <text x="820" y="363" font-size="14" fill="#9c9ca8" text-anchor="middle">Its own ticket</text>
+  <text x="30" y="427" font-size="17" fill="#d9d9de" class="mono">dogtag/dc02</text>
+  <rect x="250" y="390" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="356" y="427" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="482" y="390" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="588" y="427" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+  <rect x="714" y="390" width="212" height="62" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="820" y="427" font-size="15" fill="#9c9ca8" text-anchor="middle">Refused</text>
+</svg>

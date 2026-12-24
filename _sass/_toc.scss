@@ -1,0 +1,139 @@
+/* The collapsible list written in each post. */
+.toc-container {
+    background: var(--surface);
+}
+
+.toc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 0;
+    background: none;
+    color: var(--text-strong);
+    font: 600 1.1rem/1.2 var(--font-display);
+    text-align: left;
+    cursor: pointer;
+}
+
+.toc-toggle::after {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border: solid var(--accent);
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.3s var(--ease);
+}
+
+.toc-toggle.expanded::after {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.js .toc-content:not(.expanded) {
+    display: none;
+}
+
+.toc-content {
+    padding: 0 1.25rem 1.25rem;
+}
+
+.toc-content a {
+    text-decoration: none;
+}
+
+.toc-content a:hover {
+    color: var(--accent);
+}
+
+/* The copy beside the article. It never overlaps the text. */
+.side-toc {
+    display: none;
+}
+
+@media (min-width: 1160px) {
+    .js .post {
+        grid-template-columns: minmax(0, 48rem) 15.5rem;
+        justify-content: space-between;
+        gap: 3rem;
+    }
+
+    .js .side-toc {
+        display: block;
+    }
+
+    .js .toc-container {
+        display: none;
+    }
+
+    .side-toc > nav:not([hidden]) {
+        position: sticky;
+        top: calc(var(--header-height) + 2rem);
+        display: flex;
+        flex-direction: column;
+        max-height: calc(100vh - var(--header-height) - 4rem);
+    }
+}
+
+.side-toc-title {
+    padding-bottom: 0.75rem;
+    color: var(--text-strong);
+    font: 600 1.1rem/1.2 var(--font-display);
+}
+
+.side-toc-list {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-left: 1px solid var(--line);
+    scrollbar-width: thin;
+    scrollbar-color: #4a4a55 transparent;
+}
+
+.side-toc-list ol,
+.side-toc-list ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.side-toc-list a {
+    position: relative;
+    display: block;
+    padding: 0.32rem 0.5rem 0.32rem 1.1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.side-toc-list li li a {
+    padding-left: 2rem;
+}
+
+.side-toc-list li li li a {
+    padding-left: 2.9rem;
+}
+
+.side-toc-list a::before {
+    content: "";
+    position: absolute;
+    top: 0.3rem;
+    bottom: 0.3rem;
+    left: 0;
+    width: 0.3rem;
+    background: var(--accent);
+    clip-path: polygon(0 0, 100% 22%, 100% 100%, 0 78%);
+    transform: scaleY(0);
+    transition: transform 0.3s var(--ease);
+}
+
+.side-toc-list a:hover,
+.side-toc-list a.active {
+    color: var(--text-strong);
+}
+
+.side-toc-list a.active::before {
+    transform: scaleY(1);
+}

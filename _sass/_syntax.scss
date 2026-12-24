@@ -1,0 +1,130 @@
+code,
+pre {
+    font-family: var(--font-mono);
+}
+
+:not(pre) > code {
+    padding: 0.12em 0.38em;
+    border-radius: 3px;
+    background: var(--surface-2);
+    color: #ffb3ab;
+    font-size: 0.88em;
+    overflow-wrap: anywhere;
+}
+
+div.highlighter-rouge {
+    position: relative;
+}
+
+pre {
+    margin: 0;
+    padding: 1.1rem 1.25rem;
+    border-radius: 4px;
+    background: #0c0c0e;
+    font-size: 0.8438rem;
+    line-height: 1.6;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #4a4a55 transparent;
+    tab-size: 4;
+}
+
+/* Title bar linking to where a snippet came from:
+   [path/to/file *L1–L9*](url)
+   {: .code-source} */
+.prose .code-source {
+    margin-bottom: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 4px 4px 0 0;
+    background: var(--surface);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.5;
+
+    a {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.6rem 1.25rem;
+        color: var(--muted);
+        text-decoration: none;
+        overflow-wrap: anywhere;
+    }
+
+    a:hover {
+        color: var(--text-strong);
+    }
+
+    em {
+        flex: none;
+        font-style: normal;
+    }
+
+    em::after {
+        content: " ↗";
+    }
+
+    + div.highlighter-rouge {
+        margin-top: 0;
+
+        pre {
+            border-top-left-radius: 0;
+            border-top-right-radius: 0;
+        }
+    }
+}
+
+.copy-button {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.3rem 0.7rem;
+    border: 0;
+    border-radius: 3px;
+    background: var(--surface-2);
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.highlighter-rouge:hover > .copy-button,
+.copy-button:focus-visible {
+    opacity: 1;
+}
+
+.copy-button:hover {
+    background: var(--accent);
+    color: #131316;
+}
+
+@media (hover: none) {
+    .copy-button {
+        opacity: 0.85;
+    }
+}
+
+.highlight {
+    /* Keywords and operators */
+    .k, .kc, .kd, .kn, .kp, .kr, .kt, .o, .ow { color: #ff8080; }
+
+    /* Strings */
+    .s, .s1, .s2, .sa, .sb, .sc, .sd, .dl, .se, .sh, .si, .sx, .sr, .ss { color: #ecc98d; }
+
+    /* Functions, classes, decorators */
+    .nf, .fm, .nc, .nd { color: #8fd6b4; }
+
+    /* Built-ins, namespaces, tags */
+    .nb, .bp, .nn, .nx, .nt { color: #8ecae6; }
+
+    /* Numbers and constants */
+    .m, .mb, .mf, .mh, .mi, .mo, .il, .no { color: #c7a8f5; }
+
+    /* Comments */
+    .c, .c1, .cm, .cs, .cp, .cpf, .ch { color: #8f95a8; font-style: italic; }
+
+    /* Diffs */
+    .gd { color: #ff8080; }
+    .gi { color: #8fd6b4; }
+}

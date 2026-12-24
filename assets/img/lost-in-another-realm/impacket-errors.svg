@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="466" viewBox="0 0 960 466" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>The steps from logging in to using a ticket, why Impacket fails at each one on FreeIPA, and what to use instead</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="466" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">Step</text>
+  <text x="350" y="42" font-size="15" fill="#9c9ca8">Why Impacket fails</text>
+  <text x="690" y="42" font-size="15" fill="#9c9ca8">Use instead</text>
+  <rect x="20" y="58" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="88" font-size="16" fill="#fff" font-weight="600">1. Log in</text>
+  <text x="40" y="112" font-size="14" fill="#9c9ca8" class="mono">getTGT.py</text>
+  <text x="350" y="99" font-size="15" fill="#ff5757">Can&#x27;t read FreeIPA&#x27;s reply</text>
+  <rect x="676" y="70" width="250" height="46" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="690" y="99" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">kinit</text>
+  <rect x="20" y="138" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="168" font-size="16" fill="#fff" font-weight="600">2. Get a ticket</text>
+  <text x="40" y="192" font-size="14" fill="#9c9ca8" class="mono">getST.py</text>
+  <text x="350" y="179" font-size="15" fill="#ff5757">Leaves out a checksum</text>
+  <rect x="676" y="150" width="250" height="46" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="690" y="179" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">kvno</text>
+  <rect x="20" y="218" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="248" font-size="16" fill="#fff" font-weight="600">3. Impersonate a user</text>
+  <text x="40" y="272" font-size="14" fill="#9c9ca8" class="mono">getST.py -impersonate</text>
+  <text x="350" y="248" font-size="15" fill="#ff5757">Leaves out a checksum,</text>
+  <text x="350" y="271" font-size="15" fill="#ff5757">and needs the realm in capitals</text>
+  <rect x="676" y="230" width="250" height="46" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="690" y="259" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">kvno -U &lt;user&gt; -P</text>
+  <rect x="20" y="298" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="328" font-size="16" fill="#fff" font-weight="600">4a. Use it on SMB</text>
+  <text x="40" y="352" font-size="14" fill="#9c9ca8" class="mono">smbclient.py</text>
+  <text x="350" y="339" font-size="15" fill="#ff5757">Needs the realm in capitals</text>
+  <rect x="676" y="310" width="250" height="46" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="690" y="339" font-size="15" fill="#8fd6b4" font-weight="600">Realm as DEV.XENON.COM</text>
+  <rect x="20" y="378" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="408" font-size="16" fill="#fff" font-weight="600">4b. Use it on LDAP</text>
+  <text x="40" y="432" font-size="14" fill="#9c9ca8" class="mono">GetADUsers.py</text>
+  <text x="350" y="408" font-size="15" fill="#ff5757">Leaves out a header,</text>
+  <text x="350" y="431" font-size="15" fill="#ff5757">and needs the realm in capitals</text>
+  <rect x="676" y="390" width="250" height="46" fill="#2a2a31" stroke="#8fd6b4" stroke-width="1.5"/>
+  <text x="690" y="419" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">ldapsearch</text>
+</svg>

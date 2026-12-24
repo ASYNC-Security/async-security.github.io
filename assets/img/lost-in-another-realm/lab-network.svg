@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>The lab network: three /24 subnets behind one router, holding the Active Directory, shared services and FreeIPA hosts</title>
+  <rect width="960" height="500" fill="#131316"/>
+  <g fill="none" stroke="#b9b9c4" stroke-width="1.75">
+    <path d="M250 50H375M480 80V130M145 130V105H815V130"/>
+  </g>
+  <rect x="40" y="20" width="210" height="60" fill="#2a2a31"/>
+  <text x="56" y="45" font-size="17" font-weight="600" fill="#fff">Kali</text>
+  <text x="56" y="67" font-size="14" fill="#d9d9de">Our machine</text>
+  <rect x="284" y="39" width="58" height="22" fill="#131316"/><text x="313" y="55" font-size="14" fill="#d9d9de" text-anchor="middle">VPN</text>
+  <rect x="375" y="20" width="210" height="60" fill="#2a2a31"/>
+  <text x="391" y="45" font-size="17" font-weight="600" fill="#fff">Router</text>
+  <text x="391" y="67" font-size="14" fill="#d9d9de">Connects the subnets</text>
+  <g fill="#1b1b20" stroke="#303038">
+    <rect x="20" y="130" width="250" height="350"/>
+    <rect x="355" y="130" width="250" height="350"/>
+    <rect x="690" y="130" width="250" height="350"/>
+  </g>
+  <g font-size="19" font-weight="600" fill="#fff">
+    <text x="40" y="162">10.5.10.0/24</text>
+    <text x="375" y="162">10.5.15.0/24</text>
+    <text x="710" y="162">10.5.20.0/24</text>
+  </g>
+  <g font-size="15" fill="#9c9ca8">
+    <text x="40" y="185">internal.xenon.com</text>
+    <text x="375" y="185">intranet.xenon.com</text>
+    <text x="710" y="185">dev.xenon.com</text>
+  </g>
+  <g fill="#2a2a31">
+    <rect x="40" y="205" width="210" height="76"/>
+    <rect x="40" y="295" width="210" height="76"/>
+    <rect x="375" y="205" width="210" height="76"/>
+    <rect x="375" y="295" width="210" height="76"/>
+    <rect x="710" y="205" width="210" height="76"/>
+    <rect x="710" y="295" width="210" height="76"/>
+    <rect x="710" y="385" width="210" height="76"/>
+  </g>
+  <g fill="none" stroke="#ff5757" stroke-width="2">
+    <rect x="40" y="205" width="210" height="76"/>
+    <rect x="710" y="205" width="210" height="76"/>
+  </g>
+  <g font-size="19" font-weight="600" fill="#fff">
+    <text x="56" y="237">dc01</text>
+    <text x="56" y="327">srv01</text>
+    <text x="391" y="237">bastion</text>
+    <text x="391" y="327">sso</text>
+    <text x="726" y="237">dc02</text>
+    <text x="726" y="327">dev01</text>
+    <text x="726" y="417">ci01</text>
+  </g>
+  <g font-size="15" fill="#ff5757" text-anchor="end">
+    <text x="236" y="237">.3</text>
+    <text x="236" y="327">.10</text>
+    <text x="571" y="237">.3</text>
+    <text x="571" y="327">.5</text>
+    <text x="906" y="237">.4</text>
+    <text x="906" y="327">.5</text>
+    <text x="906" y="417">.3</text>
+  </g>
+  <g font-size="15" fill="#d9d9de">
+    <text x="56" y="263">Active Directory, DNS</text>
+    <text x="56" y="353">Windows server</text>
+    <text x="391" y="263">Warpgate</text>
+    <text x="391" y="353">Keycloak, midPoint</text>
+    <text x="726" y="263">FreeIPA</text>
+    <text x="726" y="353">PostgreSQL</text>
+    <text x="726" y="443">Jenkins</text>
+  </g>
+</svg>

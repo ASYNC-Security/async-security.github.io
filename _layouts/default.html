@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#131316">
+    <script>document.documentElement.classList.add('js');</script>
+    {% seo %}
+    <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+    <link rel="preload" href="{{ '/assets/fonts/league-spartan.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/fonts/plex-sans-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+</head>
+<body{% if page.team %} data-team="{{ page.team | escape }}"{% endif %}>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {% include site-header.html %}
+    <main id="main">
+        {{ content }}
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <a class="brand" href="{{ '/' | relative_url }}">
+                {% include icons/mark.svg %}
+                <span>{{ site.title }}</span>
+            </a>
+            <nav class="site-nav" aria-label="Social">
+                {% include org-links.html %}
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

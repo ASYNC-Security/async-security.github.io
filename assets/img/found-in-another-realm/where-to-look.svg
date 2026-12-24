@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Requests for a ticket go to the KDC and end up in krb5kdc.log. LDAP goes to the directory server and its access log. The Web UI and API go through Apache, to access_log, error_log and the journal. File shares go to Samba, with one log for each client</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="400" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">The attacker wants</text>
+  <text x="370" y="42" font-size="15" fill="#9c9ca8">So they talk to</text>
+  <text x="630" y="42" font-size="15" fill="#9c9ca8">And it gets logged in</text>
+  <rect x="20" y="58" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="99" font-size="16" fill="#fff" font-weight="600">A ticket</text>
+  <path d="M260 93H348" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="370" y="89" font-size="16" fill="#fff" font-weight="600">KDC</text>
+  <text x="370" y="112" font-size="14" fill="#9c9ca8">Port 88</text>
+  <path d="M540 93H608" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="630" y="99" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">krb5kdc.log</text>
+  <rect x="20" y="140" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="181" font-size="16" fill="#fff" font-weight="600">Users, groups, keys</text>
+  <path d="M260 175H348" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="370" y="171" font-size="16" fill="#fff" font-weight="600">Directory server</text>
+  <text x="370" y="194" font-size="14" fill="#9c9ca8">LDAP, 389 and 636</text>
+  <path d="M540 175H608" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="630" y="181" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">access</text>
+  <rect x="20" y="222" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="263" font-size="16" fill="#fff" font-weight="600">The Web UI or the API</text>
+  <path d="M260 257H348" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="370" y="253" font-size="16" fill="#fff" font-weight="600">Apache</text>
+  <text x="370" y="276" font-size="14" fill="#9c9ca8">HTTPS, 443</text>
+  <path d="M540 257H608" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="630" y="263" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">access_log, error_log, journal</text>
+  <rect x="20" y="304" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="345" font-size="16" fill="#fff" font-weight="600">A file share</text>
+  <path d="M260 339H348" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="370" y="335" font-size="16" fill="#fff" font-weight="600">Samba</text>
+  <text x="370" y="358" font-size="14" fill="#9c9ca8">SMB, 445</text>
+  <path d="M540 339H608" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#al)"/>
+  <text x="630" y="345" font-size="15" fill="#8fd6b4" font-weight="600" class="mono">log.&lt;client address&gt;</text>
+</svg>

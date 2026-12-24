@@ -1,0 +1,7 @@
+# Keyed by the ids used in a post's `authors` list.
+zavier:
+  name: "Zavier Lee"
+  avatar: "/assets/img/authors/zavier.png"
+  title: "Offensive Security Engineer"
+  twitter: "https://x.com/gatariee"
+  github: "https://github.com/gatariee"
