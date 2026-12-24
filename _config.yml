@@ -2,6 +2,9 @@ logo: /assets/img/logo.png
 title: ASYNC Security Labs
 description: " "
 
+# Post dates are in Singapore time. GitHub builds in UTC, and would hide a post dated "today" until 08:00 here.
+timezone: Asia/Singapore
+
 repository: ASYNC-Security/async-security.github.io
 github:
   repository_name: async-security.github.io
