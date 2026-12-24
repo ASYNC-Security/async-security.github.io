@@ -6,6 +6,11 @@ header {
     margin-left: -20px;
 }
 
+/* The logo already shows the site name. */
+header h1 {
+    display: none;
+}
+
 section {
     width: calc(100% - 220px);
     float: right;
@@ -18,6 +23,9 @@ footer {
 }
 
 @media (max-width: 962px) {
+    .wrapper {
+        width: auto;
+    }
     header {
         display: none;
     }

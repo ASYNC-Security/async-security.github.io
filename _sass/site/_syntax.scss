@@ -25,6 +25,7 @@ code.highlighter-rouge {
     padding: 0.2em 0.4em;
     border-radius: 3px;
     font-size: 0.9em;
+    overflow-wrap: anywhere;
 }
 
 /* Syntax highlighting colors - optimized for Python and other languages */
@@ -88,7 +89,7 @@ code.highlighter-rouge {
 .highlight .cp,
 .highlight .cpf,
 .highlight .ch {
-    color: #6272a4 !important;
+    color: #8b9bc8 !important;
     font-style: italic;
 }
 
@@ -169,5 +170,5 @@ code.highlighter-rouge {
 
 /* Line numbers if used */
 .highlight .lineno {
-    color: #6272a4 !important;
+    color: #8b9bc8 !important;
 }

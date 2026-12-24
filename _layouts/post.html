@@ -20,8 +20,8 @@ layout: default
 {% include author-card.html id=id %}
 {% endfor %}
 
-{% include mini-toc.html %}
-
 {{ content }}
+
+{% include mini-toc.html %}
 
 <script src="{{ '/assets/js/toc.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>

@@ -3,7 +3,7 @@ plugins:
   - jekyll-remote-theme
 
 logo: /assets/img/logo.png
-title: " "
+title: ASYNC Security Labs
 description: " "
 show_downloads: false
 

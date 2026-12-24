@@ -82,11 +82,15 @@
 .mini-toc-minimize svg {
     width: 14px;
     height: 14px;
-    transition: transform 0.3s ease;
 }
 
-.mini-toc.minimized .mini-toc-minimize svg {
-    transform: rotate(180deg);
+.mini-toc-minimize span {
+    display: flex;
+}
+
+.mini-toc.minimized .mini-toc-icon-minimize,
+.mini-toc:not(.minimized) .mini-toc-icon-open {
+    display: none;
 }
 
 .mini-toc-content {
