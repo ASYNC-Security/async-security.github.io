@@ -1,0 +1,281 @@
+/* Rendered Markdown. */
+.prose {
+    margin-top: 2.5rem;
+    overflow-wrap: break-word;
+}
+
+.prose > * + * {
+    margin-top: 1.35rem;
+}
+
+.prose > br {
+    display: none;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+    position: relative;
+}
+
+.prose > * + h1 {
+    margin-top: 5rem;
+}
+
+.prose > * + h2 {
+    margin-top: 3.75rem;
+}
+
+.prose > * + h3 {
+    margin-top: 2.75rem;
+}
+
+.prose > * + h4 {
+    margin-top: 2.25rem;
+}
+
+.prose h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+/* A slanted red chip marks the start of each flag or chapter. */
+.prose h1::before {
+    content: "";
+    display: block;
+    width: 3.25rem;
+    height: 0.6rem;
+    margin: 0 0 1.1rem 0.2rem;
+    background: var(--accent);
+    transform: skewX(calc(var(--slant) * -1));
+}
+
+.prose h2 {
+    font-size: 1.95rem;
+    letter-spacing: -0.015em;
+}
+
+.prose h3 {
+    font-size: 1.45rem;
+}
+
+.prose h4 {
+    font-size: 1.2rem;
+}
+
+.heading-link {
+    margin-left: 0.35em;
+    color: var(--accent);
+    text-decoration: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+
+.heading-link::before {
+    content: "#";
+}
+
+:hover > .heading-link,
+.heading-link:focus-visible {
+    opacity: 1;
+}
+
+.prose p a,
+.prose li a,
+.prose td a,
+.prose blockquote a {
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.2em;
+    text-decoration-skip-ink: none; /* no gaps around letters like g */
+    transition: color 0.15s;
+}
+
+.prose p a:hover,
+.prose li a:hover,
+.prose td a:hover {
+    color: var(--accent);
+}
+
+.prose strong {
+    color: var(--text-strong);
+    font-weight: 600;
+}
+
+.prose ul,
+.prose ol {
+    margin-bottom: 0;
+    padding-left: 1.4rem;
+}
+
+.prose li + li {
+    margin-top: 0.4rem;
+}
+
+.prose li::marker {
+    color: var(--accent);
+}
+
+.prose blockquote {
+    position: relative;
+    margin: 1.75rem 0 0;
+    padding: 1.1rem 1.4rem 1.1rem 2.75rem;
+    background: var(--surface);
+    overflow: hidden;
+}
+
+.prose blockquote::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0.6rem;
+    width: 1.4rem;
+    background: var(--accent);
+    /* Fixed ends, so the line stays clear of the text however tall the box is. */
+    clip-path: polygon(calc(100% - 0.4rem) 0, 100% 0, 0.4rem 100%, 0 100%);
+}
+
+.prose blockquote > * + * {
+    margin-top: 0.75rem;
+}
+
+.prose hr {
+    height: 1px;
+    margin: 3rem 0 0;
+    border: 0;
+    background: var(--line);
+}
+
+.prose table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+    padding: 0.5rem 1rem 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+.zoom-button {
+    display: block;
+    max-width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.prose img {
+    display: block;
+    border-radius: 4px;
+}
+
+.zoom-button img {
+    transition: filter 0.2s;
+}
+
+.zoom-button:hover img {
+    filter: brightness(1.12);
+}
+
+/* Step-through diagrams. Until post.js adds .ready, this is an image and a list. */
+.steps > ol {
+    margin-top: 1.35rem;
+}
+
+@media screen {
+    .steps.ready {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        column-gap: 0.75rem;
+    }
+
+    .steps.ready > p {
+        grid-column: 1 / -1;
+        min-width: 0;
+    }
+
+    /* Captions share one cell, so the longest one sets the height. */
+    .steps.ready > ol {
+        display: grid;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+        color: var(--text-strong);
+        font-weight: 600;
+    }
+
+    .steps.ready li {
+        grid-area: 1 / 1;
+        align-self: center;
+        margin: 0;
+        visibility: hidden;
+    }
+
+    .steps.ready li.current {
+        visibility: visible;
+    }
+}
+
+.step-arrow {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: var(--surface-2);
+    color: var(--text-strong);
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+}
+
+@media (hover: hover) {
+    .step-arrow:hover {
+        background: var(--accent);
+        color: var(--bg);
+    }
+}
+
+.step-arrow::before {
+    content: "";
+    width: 0.6rem;
+    height: 0.6rem;
+    border: solid currentColor;
+    border-width: 2px 2px 0 0;
+    transform: translateX(-15%) rotate(45deg);
+}
+
+.step-arrow.previous::before {
+    transform: translateX(15%) rotate(-135deg);
+}
+
+.step-markers {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.step-markers span {
+    width: 1.25rem;
+    height: 0.35rem;
+    background: var(--line);
+    transform: skewX(calc(-1 * var(--slant)));
+    transition: background 0.15s;
+}
+
+.step-markers .current {
+    background: var(--accent);
+}

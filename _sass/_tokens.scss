@@ -1,0 +1,70 @@
+@font-face {
+    font-family: "League Spartan";
+    src: url("../fonts/league-spartan.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("../fonts/plex-sans-400.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("../fonts/plex-sans-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("../fonts/plex-sans-600.woff2") format("woff2");
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Mono";
+    src: url("../fonts/plex-mono-400.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    --bg: #131316;
+    --surface: #1b1b20;
+    --surface-2: #25252b;
+    --line: #303038;
+    --text: #d9d9de;
+    --text-strong: #ffffff;
+    --muted: #9c9ca8;
+    --accent: #ff5757; /* the red of the logo */
+
+    --font-display: "League Spartan", "Century Gothic", sans-serif;
+    --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", Consolas, "DejaVu Sans Mono", monospace;
+
+    --page: 74rem;
+    --gutter: clamp(1.25rem, 4vw, 3rem);
+    --header-height: 4rem;
+
+    /* The slope of the cuts in the logo. */
+    --slant: 30deg;
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-team="blue"] {
+    --accent: #65baff;
+    --team-rgb: 101, 186, 255;
+    --surface: #192330;
+}
+
+[data-team="red"] {
+    --accent: #ff7373;
+    --team-rgb: 255, 115, 115;
+    --surface: #2c1c21;
+}

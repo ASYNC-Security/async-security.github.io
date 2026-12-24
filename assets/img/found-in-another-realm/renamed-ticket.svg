@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>The KDC logs a ticket for host/dc02. Renaming it to cifs/dc02 leaves nothing in any log. Samba then logs that it has no key for the cifs ticket, but only if it refuses it</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="318" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">What the attacker does</text>
+  <text x="520" y="42" font-size="15" fill="#9c9ca8">What the logs show</text>
+  <rect x="20" y="58" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="99" font-size="16" fill="#9c9ca8" font-weight="600">1</text>
+  <text x="68" y="89" font-size="16" fill="#fff" font-weight="600">Gets a ticket for host/dc02</text>
+  <text x="68" y="112" font-size="14" fill="#9c9ca8">From the KDC, with S4U2Proxy</text>
+  <text x="520" y="89" font-size="16" fill="#8fd6b4" font-weight="600">A service asked for host/dc02</text>
+  <text x="520" y="112" font-size="14" fill="#9c9ca8">krb5kdc.log</text>
+  <rect x="20" y="140" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="181" font-size="16" fill="#9c9ca8" font-weight="600">2</text>
+  <text x="68" y="171" font-size="16" fill="#fff" font-weight="600">Renames it to cifs/dc02</text>
+  <text x="68" y="194" font-size="14" fill="#9c9ca8">On their own machine</text>
+  <text x="520" y="181" font-size="16" fill="#ff5757" font-weight="600">Nothing</text>
+  <rect x="20" y="222" width="920" height="70" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="263" font-size="16" fill="#9c9ca8" font-weight="600">3</text>
+  <text x="68" y="253" font-size="16" fill="#fff" font-weight="600">Sends it to Samba</text>
+  <text x="68" y="276" font-size="14" fill="#9c9ca8">As a ticket for cifs/dc02</text>
+  <text x="520" y="253" font-size="16" fill="#f0b86e" font-weight="600">No key for this cifs ticket</text>
+  <text x="520" y="276" font-size="14" fill="#9c9ca8">Samba&#x27;s log, only if it was refused</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Active Directory and FreeIPA joined by a forest trust, with shared IAM and PAM services</title>
+  <style>
+    /* minimal-enterprise.svg#step3 shows step 3; without a fragment nothing is highlighted. */
+    .step { display: none }
+    #step1:target ~ .s1,
+    #step2:target ~ .s2,
+    #step3:target ~ .s3,
+    #step4:target ~ .s4,
+    #step5:target ~ .s5,
+    #step6:target ~ .s6,
+    #step7:target ~ .s7 { display: inline }
+    g:target ~ .trust { opacity: 0.35 }
+    #step7:target ~ .trust { opacity: 1 }
+    #step6:target ~ text .midpoint { fill: #ff5757 }
+  </style>
+  <defs>
+    <marker id="trust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+    <marker id="link" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+  </defs>
+  <g id="step1"/>
+  <g id="step2"/>
+  <g id="step3"/>
+  <g id="step4"/>
+  <g id="step5"/>
+  <g id="step6"/>
+  <g id="step7"/>
+  <rect width="960" height="520" fill="#131316"/>
+  <rect x="20" y="20" width="250" height="330" fill="#1b1b20" stroke="#303038"/>
+  <text x="40" y="54" font-size="19" font-weight="600" fill="#fff">internal.xenon.com</text>
+  <text x="40" y="77" font-size="15" fill="#9c9ca8">Active Directory forest</text>
+  <rect x="690" y="20" width="250" height="480" fill="#1b1b20" stroke="#303038"/>
+  <text x="710" y="54" font-size="19" font-weight="600" fill="#fff">dev.xenon.com</text>
+  <text x="710" y="77" font-size="15" fill="#9c9ca8">FreeIPA domain</text>
+  <rect x="355" y="170" width="250" height="330" fill="#1b1b20" stroke="#303038"/>
+  <text x="375" y="204" font-size="19" font-weight="600" fill="#fff">intranet.xenon.com</text>
+  <text x="375" y="227" font-size="15" fill="#9c9ca8">Shared services</text>
+  <path d="M145 180V250" fill="none" stroke="#9c9ca8" stroke-width="1.75" stroke-dasharray="5 5"/>
+  <rect x="92.0" y="204" width="106" height="22" fill="#1b1b20"/><text x="145" y="220" font-size="14" fill="#d9d9de" text-anchor="middle">domain member</text>
+  <path d="M910 140H926V450H910M926 295H910" fill="none" stroke="#9c9ca8" stroke-width="1.75" stroke-dasharray="5 5"/>
+  <rect x="757.0" y="204" width="116" height="22" fill="#1b1b20"/><text x="815" y="220" font-size="14" fill="#d9d9de" text-anchor="middle">domain members</text>
+  <g class="trust">
+    <path d="M252 125H708" fill="none" stroke="#ff5757" stroke-width="3" marker-start="url(#trust)" marker-end="url(#trust)"/>
+    <text x="480" y="108" font-size="17" font-weight="600" fill="#ff5757" text-anchor="middle">Two-way forest trust</text>
+  </g>
+  <path d="M250 440H284V290H375" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M375 440H312V160H250" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M585 290H630V150H710" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M585 420H662V168H710" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M710 458H585" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M480 330V400" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <g class="step s1" fill="none" stroke="#ff5757" stroke-width="3">
+    <path d="M250 440H284V290H375" marker-end="url(#trust)"/>
+  </g>
+  <g class="step s2" fill="none" stroke="#ff5757" stroke-width="3">
+    <path d="M480 330V400" marker-end="url(#trust)"/>
+  </g>
+  <g class="step s3" fill="none" stroke="#ff5757" stroke-width="3">
+    <path d="M375 440H312V160H250" marker-end="url(#trust)"/>
+    <path d="M585 420H662V168H710" marker-end="url(#trust)"/>
+  </g>
+  <g class="step s4" fill="none" stroke="#ff5757" stroke-width="3">
+    <path d="M585 290H630V150H710" marker-end="url(#trust)"/>
+  </g>
+  <g class="step s5" fill="none" stroke="#ff5757" stroke-width="3">
+    <path d="M710 458H585" marker-end="url(#trust)"/>
+  </g>
+  <rect x="266.0" y="380" width="36" height="22" fill="#131316"/><text x="284" y="396" font-size="14" fill="#d9d9de" text-anchor="middle">SSH</text>
+  <rect x="287.0" y="219" width="50" height="22" fill="#131316"/><text x="312" y="235" font-size="14" fill="#d9d9de" text-anchor="middle">LDAPS</text>
+  <rect x="612.0" y="209" width="36" height="22" fill="#131316"/><text x="630" y="225" font-size="14" fill="#d9d9de" text-anchor="middle">SSH</text>
+  <rect x="637.0" y="309" width="50" height="22" fill="#131316"/><text x="662" y="325" font-size="14" fill="#d9d9de" text-anchor="middle">LDAPS</text>
+  <rect x="627.0" y="447" width="42" height="22" fill="#131316"/><text x="648" y="463" font-size="14" fill="#d9d9de" text-anchor="middle">OIDC</text>
+  <rect x="459.0" y="353" width="42" height="22" fill="#1b1b20"/><text x="480" y="369" font-size="14" fill="#d9d9de" text-anchor="middle">OIDC</text>
+  <rect x="40" y="100" width="210" height="80" fill="#2a2a31"/>
+  <text x="56" y="133" font-size="19" font-weight="600" fill="#fff">dc01</text>
+  <text x="56" y="159" font-size="15" fill="#d9d9de">Active Directory</text>
+  <rect x="40" y="250" width="210" height="80" fill="#2a2a31"/>
+  <text x="56" y="283" font-size="19" font-weight="600" fill="#fff">srv01</text>
+  <text x="56" y="309" font-size="15" fill="#d9d9de">Windows server</text>
+  <rect x="375" y="250" width="210" height="80" fill="#2a2a31"/>
+  <text x="391" y="283" font-size="19" font-weight="600" fill="#fff">bastion</text>
+  <text x="391" y="309" font-size="15" fill="#d9d9de">Warpgate</text>
+  <path d="M533 264h42l-10 22h-42z" fill="#ff5757"/><text x="549" y="280.5" font-size="14" font-weight="600" fill="#131316" text-anchor="middle">PAM</text>
+  <rect x="375" y="400" width="210" height="80" fill="#2a2a31"/>
+  <text x="391" y="433" font-size="19" font-weight="600" fill="#fff">sso</text>
+  <text x="391" y="459" font-size="15" fill="#d9d9de">Keycloak, <tspan class="midpoint">midPoint</tspan></text>
+  <path d="M533 414h42l-10 22h-42z" fill="#ff5757"/><text x="549" y="430.5" font-size="14" font-weight="600" fill="#131316" text-anchor="middle">IAM</text>
+  <rect x="710" y="100" width="210" height="80" fill="#2a2a31"/>
+  <text x="726" y="133" font-size="19" font-weight="600" fill="#fff">dc02</text>
+  <text x="726" y="159" font-size="15" fill="#d9d9de">FreeIPA</text>
+  <rect x="710" y="255" width="210" height="80" fill="#2a2a31"/>
+  <text x="726" y="288" font-size="19" font-weight="600" fill="#fff">dev01</text>
+  <text x="726" y="314" font-size="15" fill="#d9d9de">PostgreSQL</text>
+  <rect x="710" y="410" width="210" height="80" fill="#2a2a31"/>
+  <text x="726" y="443" font-size="19" font-weight="600" fill="#fff">ci01</text>
+  <text x="726" y="469" font-size="15" fill="#d9d9de">Jenkins</text>
+  <rect x="40" y="400" width="210" height="80" fill="#2a2a31"/>
+  <text x="56" y="433" font-size="19" font-weight="600" fill="#fff">User</text>
+  <text x="56" y="459" font-size="15" fill="#d9d9de">From either directory</text>
+  <g class="step s1" fill="none" stroke="#ff5757" stroke-width="2"><rect x="40" y="400" width="210" height="80"/><rect x="375" y="250" width="210" height="80"/></g>
+  <g class="step s2" fill="none" stroke="#ff5757" stroke-width="2"><rect x="375" y="250" width="210" height="80"/><rect x="375" y="400" width="210" height="80"/></g>
+  <g class="step s3" fill="none" stroke="#ff5757" stroke-width="2"><rect x="375" y="400" width="210" height="80"/><rect x="40" y="100" width="210" height="80"/><rect x="710" y="100" width="210" height="80"/></g>
+  <g class="step s4" fill="none" stroke="#ff5757" stroke-width="2"><rect x="375" y="250" width="210" height="80"/><rect x="710" y="100" width="210" height="80"/></g>
+  <g class="step s5" fill="none" stroke="#ff5757" stroke-width="2"><rect x="710" y="410" width="210" height="80"/><rect x="375" y="400" width="210" height="80"/></g>
+  <g class="step s6" fill="none" stroke="#ff5757" stroke-width="2"><rect x="375" y="400" width="210" height="80"/></g>
+  <g class="step s7" fill="none" stroke="#ff5757" stroke-width="2"><rect x="40" y="100" width="210" height="80"/><rect x="710" y="100" width="210" height="80"/></g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>A user logging in to a Linux host enrolled in FreeIPA</title>
+  <style>
+    /* freeipa-login.svg#step3 shows step 3; without a fragment nothing is highlighted. */
+    .step { display: none }
+    #step1:target ~ .s1,
+    #step2:target ~ .s2,
+    #step3:target ~ .s3,
+    #step4:target ~ .s4,
+    #step5:target ~ .s5,
+    #step6:target ~ .s6 { display: inline }
+  </style>
+  <defs>
+    <marker id="active" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+    <marker id="link" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+  </defs>
+  <g id="step1"/>
+  <g id="step2"/>
+  <g id="step3"/>
+  <g id="step4"/>
+  <g id="step5"/>
+  <g id="step6"/>
+  <rect width="960" height="520" fill="#131316"/>
+  <rect x="295" y="150" width="250" height="180" fill="#1b1b20" stroke="#303038"/>
+  <text x="315" y="184" font-size="19" font-weight="600" fill="#fff">dev01</text>
+  <text x="315" y="207" font-size="15" fill="#9c9ca8">Enrolled Linux host</text>
+  <rect x="620" y="20" width="320" height="480" fill="#1b1b20" stroke="#303038"/>
+  <text x="640" y="54" font-size="19" font-weight="600" fill="#fff">dc02</text>
+  <text x="640" y="77" font-size="15" fill="#9c9ca8">FreeIPA server</text>
+  <path d="M250 270H315" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M525 255H590V140H700" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M810 180V250" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M525 290H700" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <path d="M700 440H660V160H700" fill="none" stroke="#b9b9c4" stroke-width="1.75" marker-end="url(#link)"/>
+  <g class="step s1" fill="none" stroke="#ff5757" stroke-width="3"><path d="M250 270H315" marker-end="url(#active)"/></g>
+  <g class="step s2" fill="none" stroke="#ff5757" stroke-width="3"><path d="M525 255H590V140H700" marker-end="url(#active)"/></g>
+  <g class="step s3" fill="none" stroke="#ff5757" stroke-width="3"><path d="M810 180V250" marker-end="url(#active)"/></g>
+  <g class="step s4" fill="none" stroke="#ff5757" stroke-width="3"><path d="M700 140H590V255H525" marker-end="url(#active)"/></g>
+  <g class="step s5" fill="none" stroke="#ff5757" stroke-width="3"><path d="M525 290H700" marker-end="url(#active)"/></g>
+  <g class="step s6" fill="none" stroke="#ff5757" stroke-width="3"><path d="M700 440H660V160H700" marker-end="url(#active)"/></g>
+  <rect x="557" y="188" width="66" height="22" fill="#131316"/><text x="590" y="204" font-size="14" fill="#d9d9de" text-anchor="middle">Kerberos</text>
+  <rect x="569" y="279" width="42" height="22" fill="#131316"/><text x="590" y="295" font-size="14" fill="#d9d9de" text-anchor="middle">LDAP</text>
+  <rect x="789" y="204" width="42" height="22" fill="#1b1b20"/><text x="810" y="220" font-size="14" fill="#d9d9de" text-anchor="middle">LDAP</text>
+  <rect x="643" y="359" width="34" height="22" fill="#1b1b20"/><text x="660" y="375" font-size="14" fill="#d9d9de" text-anchor="middle">PKI</text>
+  <rect x="40" y="230" width="210" height="80" fill="#2a2a31"/>
+  <text x="56" y="263" font-size="19" font-weight="600" fill="#fff">User</text>
+  <text x="56" y="289" font-size="15" fill="#d9d9de">Password or smart card</text>
+  <rect x="315" y="230" width="210" height="80" fill="#2a2a31"/>
+  <text x="331" y="263" font-size="19" font-weight="600" fill="#fff">SSSD</text>
+  <text x="331" y="289" font-size="15" fill="#d9d9de">Handles the login</text>
+  <rect x="700" y="100" width="220" height="80" fill="#2a2a31"/>
+  <text x="716" y="133" font-size="19" font-weight="600" fill="#fff">KDC</text>
+  <text x="716" y="159" font-size="15" fill="#d9d9de">Issues tickets</text>
+  <rect x="700" y="250" width="220" height="80" fill="#2a2a31"/>
+  <text x="716" y="283" font-size="19" font-weight="600" fill="#fff">389 Directory Server</text>
+  <text x="716" y="309" font-size="15" fill="#d9d9de">Users, groups, policies</text>
+  <rect x="700" y="400" width="220" height="80" fill="#2a2a31"/>
+  <text x="716" y="433" font-size="19" font-weight="600" fill="#fff">Dogtag</text>
+  <text x="716" y="459" font-size="15" fill="#d9d9de">Issues certificates</text>
+  <g class="step s1" fill="none" stroke="#ff5757" stroke-width="2"><rect x="40" y="230" width="210" height="80"/><rect x="315" y="230" width="210" height="80"/></g>
+  <g class="step s2" fill="none" stroke="#ff5757" stroke-width="2"><rect x="315" y="230" width="210" height="80"/><rect x="700" y="100" width="220" height="80"/></g>
+  <g class="step s3" fill="none" stroke="#ff5757" stroke-width="2"><rect x="700" y="100" width="220" height="80"/><rect x="700" y="250" width="220" height="80"/></g>
+  <g class="step s4" fill="none" stroke="#ff5757" stroke-width="2"><rect x="700" y="100" width="220" height="80"/><rect x="315" y="230" width="210" height="80"/></g>
+  <g class="step s5" fill="none" stroke="#ff5757" stroke-width="2"><rect x="315" y="230" width="210" height="80"/><rect x="700" y="250" width="220" height="80"/></g>
+  <g class="step s6" fill="none" stroke="#ff5757" stroke-width="2"><rect x="700" y="400" width="220" height="80"/><rect x="700" y="100" width="220" height="80"/></g>
+</svg>

@@ -1,11 +1,6 @@
-remote_theme: pages-themes/minimal@v0.2.0
-plugins:
-  - jekyll-remote-theme
-
 logo: /assets/img/logo.png
 title: ASYNC Security Labs
 description: " "
-show_downloads: false
 
 repository: ASYNC-Security/async-security.github.io
 github:

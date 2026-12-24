@@ -1,12 +1,9 @@
-// Behaviour for the inline table of contents written in each post (.toc-container)
-// and the floating copy of it shown on wide screens (#miniToc).
-
-// Below this width the open panel would cover the article, so it starts minimised.
-const MINI_TOC_ROOMY = window.matchMedia('(min-width: 1620px)');
+// Behaviour for the table of contents written in each post (.toc-container) and
+// the copy of it that replaces it beside the article on wide screens (#sideToc).
 
 // How far below the top of the viewport a heading counts as reached. Must be
-// larger than the headings' scroll-margin-top so a clicked heading qualifies.
-const ACTIVE_OFFSET = 24;
+// larger than scroll-padding-top in _base.scss so a clicked heading qualifies.
+const ACTIVE_OFFSET = 96;
 
 function toggleToc() {
     const content = document.getElementById('tocContent');
@@ -15,21 +12,6 @@ function toggleToc() {
 
     button.classList.toggle('expanded', expanded);
     button.setAttribute('aria-expanded', String(expanded));
-}
-
-function setMiniTocMinimized(minimized) {
-    const miniToc = document.getElementById('miniToc');
-
-    miniToc.classList.toggle('minimized', minimized);
-    miniToc.querySelector('.mini-toc-minimize').setAttribute('aria-expanded', String(!minimized));
-
-    if (!minimized) {
-        revealActiveLink();
-    }
-}
-
-function toggleMiniToc() {
-    setMiniTocMinimized(!document.getElementById('miniToc').classList.contains('minimized'));
 }
 
 function initToc() {
@@ -47,10 +29,8 @@ function initToc() {
 
     if (!list) return;
 
-    document.getElementById('miniTocContent').appendChild(list);
-    setMiniTocMinimized(!MINI_TOC_ROOMY.matches);
-    MINI_TOC_ROOMY.addEventListener('change', event => setMiniTocMinimized(!event.matches));
-    document.getElementById('miniToc').classList.add('visible');
+    document.getElementById('sideTocList').appendChild(list);
+    document.getElementById('sideToc').hidden = false;
 
     setupActiveHighlighting(list.querySelectorAll('a'));
 }
@@ -63,7 +43,7 @@ function cloneInlineToc(inlineToc) {
 }
 
 function buildTocFromHeadings() {
-    const headings = Array.from(document.querySelectorAll('section h2, section h3, section h4'))
+    const headings = Array.from(document.querySelectorAll('.prose h2, .prose h3, .prose h4'))
         .filter(heading => heading.textContent.trim());
 
     if (headings.length === 0) return null;
@@ -89,7 +69,7 @@ function buildTocFromHeadings() {
 
 // Scrolls only the panel, never the page.
 function revealActiveLink() {
-    const panel = document.getElementById('miniTocContent');
+    const panel = document.getElementById('sideTocList');
     const link = panel.querySelector('a.active');
     if (!link) return;
 

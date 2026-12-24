@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>Impacket asks for the hosts several times but only reads one answer. When it asks for the groups next, the leftover answers come first, so it shows hosts as groups</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="420" fill="#131316"/>
+  <rect x="20" y="20" width="920" height="180" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="54" font-size="18" fill="#fff" font-weight="600">1. Impacket asks for the hosts</text>
+  <text x="40" y="80" font-size="15" fill="#9c9ca8">It asks again after every incomplete read, so the server answers several times</text>
+  <text x="40" y="138" font-size="15" fill="#d9d9de">Answers in line</text>
+  <rect x="180" y="104" width="140" height="54" fill="#8fd6b4"/>
+  <text x="250" y="137" font-size="16" fill="#131316" font-weight="600" text-anchor="middle">Hosts</text>
+  <rect x="330" y="104" width="140" height="54" fill="#2a2a31" stroke="#f0b86e" stroke-width="1.5"/>
+  <text x="400" y="137" font-size="16" fill="#f0b86e" font-weight="600" text-anchor="middle">Hosts</text>
+  <rect x="480" y="104" width="140" height="54" fill="#2a2a31" stroke="#f0b86e" stroke-width="1.5"/>
+  <text x="550" y="137" font-size="16" fill="#f0b86e" font-weight="600" text-anchor="middle">Hosts</text>
+  <text x="250" y="182" font-size="15" fill="#8fd6b4" font-weight="600" text-anchor="middle">Reads this one</text>
+  <text x="475" y="182" font-size="15" fill="#f0b86e" font-weight="600" text-anchor="middle">Left over</text>
+  <rect x="20" y="220" width="920" height="180" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="254" font-size="18" fill="#fff" font-weight="600">2. Impacket asks for the groups</text>
+  <text x="40" y="280" font-size="15" fill="#9c9ca8">The leftover answers are still first in line</text>
+  <text x="40" y="338" font-size="15" fill="#d9d9de">Answers in line</text>
+  <rect x="180" y="304" width="140" height="54" fill="#ff5757"/>
+  <text x="250" y="337" font-size="16" fill="#131316" font-weight="600" text-anchor="middle">Hosts</text>
+  <rect x="330" y="304" width="140" height="54" fill="#2a2a31" stroke="#f0b86e" stroke-width="1.5"/>
+  <text x="400" y="337" font-size="16" fill="#f0b86e" font-weight="600" text-anchor="middle">Hosts</text>
+  <rect x="480" y="304" width="140" height="54" fill="#2a2a31" stroke="#4a4a55" stroke-width="1.5"/>
+  <text x="550" y="337" font-size="16" fill="#d9d9de" font-weight="600" text-anchor="middle">Groups</text>
+  <text x="250" y="382" font-size="15" fill="#ff5757" font-weight="600" text-anchor="middle">Shows this as groups</text>
+</svg>

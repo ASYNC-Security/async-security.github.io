@@ -1,7 +1,11 @@
 ---
 ---
-@import "{{ site.theme }}";
-@import "site/base";
-@import "site/syntax";
-@import "site/layout";
-@import "site/print";
+@import "tokens";
+@import "base";
+@import "chrome";
+@import "home";
+@import "post";
+@import "prose";
+@import "syntax";
+@import "toc";
+@import "print";

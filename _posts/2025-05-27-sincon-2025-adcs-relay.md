@@ -5,8 +5,6 @@ description: "Exploiting ADCS ESC8 from a pivot in a restrictive environment by 
 authors: [zavier]
 ---
 
-# SINCON CTF 2025: All Too Relayxing
-
 During [SINCON 2025](https://www.infosec-city.com/sin-25), we sponsored and organized an Active Directory CTF with the [Range Village](https://www.rangevillage.org/). We saw an incredible turnout with nearly 50 people joining us in person, including many newcomers who had never tackled Active Directory challenges before!
 
 This is the first part of a two-part series that will provide an overview of the more "challenging" part of the CTF, which involved exploiting ESC8 from a pivot in a restrictive environment by temporarily unbinding SMB ports.

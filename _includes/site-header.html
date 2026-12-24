@@ -1,0 +1,12 @@
+<header class="site-header">
+    <div class="site-header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}">
+            {% include icons/mark.svg %}
+            <span>{{ site.title }}</span>
+        </a>
+        <nav class="site-nav" aria-label="Site">
+            {% include org-links.html %}
+        </nav>
+    </div>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+</header>

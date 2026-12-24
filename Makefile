@@ -18,8 +18,8 @@ install: ## Install gems into vendor/bundle
 	$(BUNDLE) config set --local path vendor/bundle
 	$(BUNDLE) install
 
-serve: ## Serve with live reload (HOST=0.0.0.0 PORT=4000)
-	$(JEKYLL) serve --livereload --host $(HOST) --port $(PORT)
+serve: ## Serve with drafts and live reload (HOST=0.0.0.0 PORT=4000)
+	$(JEKYLL) serve --drafts --livereload --host $(HOST) --port $(PORT)
 
 build: ## Production build into _site (DEST=_site)
 	JEKYLL_ENV=production $(JEKYLL) build --strict_front_matter --destination $(DEST)

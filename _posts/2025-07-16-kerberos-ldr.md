@@ -4,8 +4,6 @@ description: "Attacks on domain-joined Linux systems that support Kerberos SSO t
 authors: [zavier]
 ---
 
-# A Long Distance Relationship with Kerberos
-
 <div class="toc-container">
   <button class="toc-toggle" onclick="toggleToc()">Table of Contents</button>
   <div class="toc-content" id="tocContent">

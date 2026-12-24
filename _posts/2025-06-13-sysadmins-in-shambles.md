@@ -4,8 +4,6 @@ description: "Exploitation scenarios for CVE-2025-33073: reflecting NTLM and Ker
 authors: [zavier]
 ---
 
-# Sysadmins in Shambles (CVE-2025-33073)
-
 Recently, a post by [synacktiv](https://www.synacktiv.com/en/publications/ntlm-reflection-is-dead-long-live-ntlm-reflection-an-in-depth-analysis-of-cve-2025) demonstrated the capabilities of [CVE-2025-33073](https://nvd.nist.gov/vuln/detail/CVE-2025-33073) which allows for an authenticated domain user to escalate to `NT AUTHORITY\SYSTEM` on any machine, given the following conditions:
 
 * The target machine must `not` have SMB Signing enabled.

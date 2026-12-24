@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <title>After an attacker copies the cookie, they stay in when the user logs out, when an administrator resets the password, and after the session expires. Disabling the account locks them out</title>
+  <defs>
+    <marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b9b9c4"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5757"/></marker>
+  </defs>
+  <style>
+    .mono { font-family: 'IBM Plex Mono', Consolas, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <rect width="960" height="480" fill="#131316"/>
+  <text x="40" y="42" font-size="15" fill="#9c9ca8">What happens</text>
+  <text x="520" y="42" font-size="15" fill="#9c9ca8">Is the attacker still in?</text>
+  <rect x="20" y="58" width="920" height="52" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="90" font-size="16" fill="#9c9ca8" font-weight="600">1</text>
+  <text x="68" y="90" font-size="16" fill="#ff5757" font-weight="600">Malware copies the user&#x27;s cookie</text>
+  <path d="M515 73h64l-10 22h-64z" fill="#ff5757" transform="translate(5 0)"/>
+  <text x="547.0" y="89.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">Yes</text>
+  <text x="600" y="90" font-size="15" fill="#d9d9de">With the cookie</text>
+  <rect x="20" y="120" width="920" height="52" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="152" font-size="16" fill="#9c9ca8" font-weight="600">2</text>
+  <text x="68" y="152" font-size="16" fill="#fff" font-weight="600">The user logs out</text>
+  <path d="M515 135h64l-10 22h-64z" fill="#ff5757" transform="translate(5 0)"/>
+  <text x="547.0" y="151.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">Yes</text>
+  <text x="600" y="152" font-size="15" fill="#d9d9de">The cookie still works</text>
+  <rect x="20" y="182" width="920" height="52" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="214" font-size="16" fill="#9c9ca8" font-weight="600">3</text>
+  <text x="68" y="214" font-size="16" fill="#fff" font-weight="600">An admin resets the password</text>
+  <path d="M515 197h64l-10 22h-64z" fill="#ff5757" transform="translate(5 0)"/>
+  <text x="547.0" y="213.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">Yes</text>
+  <text x="600" y="214" font-size="15" fill="#d9d9de">The cookie still works</text>
+  <rect x="20" y="244" width="920" height="52" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="276" font-size="16" fill="#9c9ca8" font-weight="600">4</text>
+  <text x="68" y="276" font-size="16" fill="#ff5757" font-weight="600">The attacker sets their own password</text>
+  <path d="M515 259h64l-10 22h-64z" fill="#ff5757" transform="translate(5 0)"/>
+  <text x="547.0" y="275.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">Yes</text>
+  <text x="600" y="276" font-size="15" fill="#d9d9de">With the cookie and a password</text>
+  <rect x="20" y="306" width="920" height="52" fill="#1b1b20" stroke="#303038" stroke-width="1"/>
+  <text x="40" y="338" font-size="16" fill="#9c9ca8" font-weight="600">5</text>
+  <text x="68" y="338" font-size="16" fill="#fff" font-weight="600">The session expires</text>
+  <path d="M515 321h64l-10 22h-64z" fill="#ff5757" transform="translate(5 0)"/>
+  <text x="547.0" y="337.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">Yes</text>
+  <text x="600" y="338" font-size="15" fill="#d9d9de">With the password</text>
+  <text x="40" y="398" font-size="15" fill="#9c9ca8">Better, at step 3</text>
+  <rect x="20" y="408" width="920" height="52" fill="#1b1b20" stroke="#8fd6b4" stroke-width="2"/>
+  <text x="68" y="440" font-size="16" fill="#fff" font-weight="600">The admin also disables the account</text>
+  <path d="M515 423h64l-10 22h-64z" fill="#8fd6b4" transform="translate(5 0)"/>
+  <text x="547.0" y="439.5" font-size="14" fill="#131316" font-weight="600" text-anchor="middle">No</text>
+  <text x="600" y="440" font-size="15" fill="#d9d9de">The cookie stops working</text>
+</svg>

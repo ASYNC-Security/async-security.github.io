@@ -1,9 +1,0 @@
-{% comment %} Overrides the empty hook in the theme's default layout. Per-layout styles load after style.css. {% endcomment %}
-<link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
-{% if page.layout == 'post' or page.layout == 'home' %}
-<link rel="stylesheet" href="{{ page.layout | prepend: '/assets/css/' | append: '.css?v=' | append: site.github.build_revision | relative_url }}">
-{% endif %}
-{% if page.layout == 'post' %}
-<noscript><style>.toc-content { display: block; } .toc-toggle::after { display: none; }</style></noscript>
-{% endif %}
-{% include head-custom-google-analytics.html %}
