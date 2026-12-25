@@ -7,9 +7,7 @@ authors: [zavier]
 
 When you hear "domain controller," you probably think of Microsoft's [Active Directory Domain Services (AD DS)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview). On an engagement in a Linux-heavy environment, you might also run into [Red Hat Identity Management (IdM)](https://access.redhat.com/products/identity-management). Its upstream project is [FreeIPA](https://www.freeipa.org/page/About.html).
 
-A lot of what we know about Kerberos comes from Active Directory (AD). FreeIPA speaks the same protocol, so how much of that knowledge carries over? We tested service name substitution in our lab and got two different results on the same server. The server rejected the renamed ticket at first. Once we restored a missing key, it accepted the ticket.
-
-We also look at why Impacket and NetExec struggle with FreeIPA and discuss six findings we reported to Red Hat. Attacks across the trust boundary are a topic of their own. In the [second part](/found-in-another-realm.html), we look for evidence of these tests in the server logs.
+A lot of what we know about Kerberos attacks come from historic and ground-breaking Active Directory (AD) research. FreeIPA speaks the same protocol, so how much of that knowledge carries over? We tested several assumptions and found that FreeIPA diverges from AD in ways that both help and hinder an attacker.
 
 We'll start by explaining what FreeIPA is and how it's put together. If you already know that, skip to [Differing Implementations](#differing-implementations).
 
